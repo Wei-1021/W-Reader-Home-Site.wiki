@@ -1,0 +1,49 @@
+Welcome to the W-Reader-Home-Site wiki!
+# 自定义书源规则说明
+### JSON模板格式如下:
+```json
+[{
+    "enabled": true,
+    "id": "",
+    "name": "",
+    "baseUrl": "",
+    "header": "",
+    "hasHtml": true,
+    "searchRules": {
+        "url": "",
+        "dataBookListRule": "",
+        "bookListElementName": "",
+        "bookListUrlElement": "",
+        "bookListTitleElement": ""
+    },
+    "listMainRules": {
+        "url": "",
+        "urlDataRule": "",
+        "itemIdField": "",
+        "itemTitleField": "",
+        "listMainElementName": "",
+        "urlElement": "",
+        "titleElement": ""
+    },
+    "chapterRules": {
+        "url": "",
+        "urlDataRule": "",
+        "contentHandleRule": "",
+        "useContentOriginalStyle": false,
+        "replaceContentOriginalRegex": "",
+        "contentElementName": "",
+        "nextContentUrl": "",
+        "useNextContentApi": false,
+        "nextContentApiDataRule": "",
+        "contentRegexList": []
+    },
+    "bookInfoRules": {
+        "bookIdField": "",
+        "bookNameField": "",
+        "bookUrlField": "",
+        "bookAuthorField": "",
+        "bookDescField": "",
+        "bookImgUrlField": ""
+    }
+}]
+```
